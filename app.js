@@ -521,7 +521,7 @@ const STUDENTS = [
     meme: null, reason: null },
   { name: "JEFF LOUREMBAM",
     roll: "NDUIBC2594", course: "BCA (4 Years)", section: "SECTION C",
-    meme: null, reason: null },
+    meme: "images/NDUIBC2594-2C.jpg", reason: "relatable" },
   { name: "LONGJAM SHYAMSON",
     roll: "NDUIBC2595", course: "BCA (4 Years)", section: "SECTION C",
     meme: null, reason: null },
