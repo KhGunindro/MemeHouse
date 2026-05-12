@@ -464,7 +464,7 @@ const STUDENTS = [
     meme: null, reason: null },
   { name: "GAINAMLUNG GONMEI",
     roll: "NDUIBC2575", course: "BCA (4 Years)", section: "SECTION C",
-    meme: null, reason: null },
+    meme: "./images/Gainamlung 2614.jpg", reason: "Always me" },
   { name: "THOUNAOJAM DAYNIT SINGH",
     roll: "NDUIBC2576", course: "BCA (4 Years)", section: "SECTION C",
     meme: null, reason: null },
