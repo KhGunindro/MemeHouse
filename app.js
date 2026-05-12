@@ -426,7 +426,7 @@ const STUDENTS = [
     meme: null, reason: null },
   { name: "MONISH TENSUBAM",
     roll: "NDUIBC2562", course: "BCA (4 Years)", section: "Section B",
-    meme: null, reason: null },
+    meme: "images/IMG-20260512-WA0168.jpg", reason: null },
   { name: "LAIKHURAM DEBSON SINGH",
     roll: "NDUIBC2564", course: "BCA (4 Years)", section: "Section B",
     meme: null, reason: null },
