@@ -36,8 +36,8 @@ const STUDENTS = [
   // },
   { name: "ROJIT THOUDAM",
     roll: "NDUI-BScCS-001", course: "B.Sc. Computer Science", section: "BSc CS",
-    meme: null,   // TODO: e.g. "images/NDUI-BScCS-001.jpg"
-    reason: null  // TODO: e.g. "Describe why this meme fits them"
+    meme: "images/ai-churns-out-funnier.jpg"
+    reason: "I'm always lucky "
   },
   { name: "CHINGPONGLU PHAOMEI",
     roll: "NDUI-BScCS-003", course: "B.Sc. Computer Science", section: "BSc CS",
