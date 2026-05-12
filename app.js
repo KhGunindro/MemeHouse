@@ -605,7 +605,7 @@ const STUDENTS = [
     meme: null, reason: null },
   { name: "RONGSENBOU NEWMAI",
     roll: "NDUIBC2624", course: "BCA (4 Years)", section: "SECTION C",
-    meme: null, reason: null },
+    meme: "/images/meme.jpg", reason: "its funny" },
   { name: "JOSHUA GONMEI",
     roll: "NDUIBC2625", course: "BCA (4 Years)", section: "SECTION C",
     meme: null, reason: null },
