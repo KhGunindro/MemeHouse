@@ -47,7 +47,7 @@ const STUDENTS = [
     meme: null, reason: null },
   { name: "PUKHRAMBAM SACHINNGANBA SINGH",
     roll: "NDUI-BScCS-005", course: "B.Sc. Computer Science", section: "BSc CS",
-    meme: null, reason: null },
+    meme: "./images/NDU202501083 BSC CS.jpg", reason: "the search of kukiland" },
   { name: "REMMEI DEJONLUNGPOU RONGMEI",
     roll: "NDUI-BScCS-007", course: "B.Sc. Computer Science", section: "BSc CS",
     meme: null, reason: null },
