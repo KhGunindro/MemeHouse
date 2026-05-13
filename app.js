@@ -91,7 +91,7 @@ const STUDENTS = [
     meme: null, reason: null },
   { name: "MEDARSHANG KOCHANSHO MARING",
     roll: "NDUIBC2447", course: "BCA (4 Years)", section: "Section A",
-    meme: null, reason: null },
+    meme: "./images/Koba_meme.jpg", reason:  "Trying my Best"},
   { name: "LOUKHAM STEVEN",
     roll: "NDUIBC2448", course: "BCA (4 Years)", section: "Section A",
     meme: null, reason: null },
