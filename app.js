@@ -345,7 +345,7 @@ const STUDENTS = [
     meme: null, reason: null },
   { name: "MONALISHA THOKCHOM",
     roll: "NDUIBC2535", course: "BCA (4 Years)", section: "Section B",
-    meme: null, reason: null },
+    meme: images/btsmeme.jpeg, reason: maybe i need it },
   { name: "MAYANGLAMBAM MERINA",
     roll: "NDUIBC2536", course: "BCA (4 Years)", section: "Section B",
     meme: null, reason: null },
