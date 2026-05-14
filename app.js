@@ -581,7 +581,7 @@ const STUDENTS = [
     meme: "./images/Sushmita2614 BCA-2C.png", reason:"Life is too much" },
   { name: "KHUMUKCHAM VICTORY CHANU",
     roll: "NDUIBC2615", course: "BCA (4 Years)", section: "SECTION C",
-    meme: null, reason: null },
+    meme: "victorykh.jpg", reason: "save lives" },
   { name: "PRIYANKA BUDACHHETRY",
     roll: "NDUIBC2616", course: "BCA (4 Years)", section: "SECTION C",
     meme: null, reason: null },
